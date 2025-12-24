@@ -1,0 +1,13 @@
+streamlit
+torch
+torchvision
+sentence-transformers
+transformers
+faiss-cpu
+Pillow
+numpy
+pandas
+matplotlib
+seaborn
+python-dotenv
+google-generativeai
